@@ -311,6 +311,9 @@ Run the offline generated pack contract and scope/theme matrix with
 To check Spotlight and scoped rendering against the live TuneIn catalog, run
 `powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\Spotlight.Integration.Tests.ps1 -Output .\output\integration-check`.
 
+Pull requests run the three offline checks on Windows and analyze PowerShell for selected security-sensitive patterns.
+GitHub secret scanning and push protection complement these checks; live catalog and visual release reviews remain manual.
+
 ## Pack manifest
 
 Every build writes `tunein-artwork.json` next to the cards, and `-Pack` includes it in the ZIP. Schema 2 uses the
