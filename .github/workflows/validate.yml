@@ -15,18 +15,14 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Install Japanese fonts
-        shell: powershell
-        run: |
-          $ErrorActionPreference = 'Stop'
-          Add-WindowsCapability -Online -Name 'Language.Fonts.Jpan~~~und-JPAN~0.0.1.0'
       - name: Run offline tests
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
           & .\tests\Scoped-Artwork.Tests.ps1
           & .\tests\Category-Artwork.Tests.ps1 -Output "$env:RUNNER_TEMP\category"
-          & .\tests\Artwork-PackContract.Tests.ps1 -Output "$env:RUNNER_TEMP\contract"
+          & .\tests\Genre-Decades.Tests.ps1 -Output "$env:RUNNER_TEMP\decades"
+          & .\tests\Genre-PackNaming.Tests.ps1 -Output "$env:RUNNER_TEMP\naming"
 
   security-analysis:
     name: PowerShell security analysis
