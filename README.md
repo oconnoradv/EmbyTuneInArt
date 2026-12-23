@@ -311,9 +311,7 @@ Run the offline generated pack contract and scope/theme matrix with
 To check Spotlight and scoped rendering against the live TuneIn catalog, run
 `powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\Spotlight.Integration.Tests.ps1 -Output .\output\integration-check`.
 
-Pull requests run offline discovery, category, decade, and pack-naming checks on Windows and analyze the root PowerShell scripts for selected security-sensitive patterns.
-GitHub secret scanning and push protection complement these checks; the pack contract check requires local Windows fonts absent from GitHub-hosted runners.
-Live catalog and visual release reviews remain manual.
+Pull requests run offline discovery, category, decade, and pack-naming checks on Windows, analyze the root PowerShell scripts for selected security-sensitive patterns, and scan full Git history and working-tree files for secrets. GitHub secret scanning and push protection complement these checks. The pack contract check requires local Windows fonts absent from GitHub-hosted runners; live catalog, visual, and Emby-host release checks remain manual. See the [pre-release checklist](docs/release-checks.md).
 
 ## Pack manifest
 
