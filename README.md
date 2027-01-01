@@ -2,6 +2,9 @@
 
 ![EmbyTuneInArt artwork packs](docs/embytuneinart-banner.png)
 
+**Try it in your browser:** [interactive demo](https://www.oconnoradv.com/tunein-art-gallery-builder-app-demonstration/) (simulated build; no PowerShell runs).<br>
+More demos: [My Open-Source Software Demonstrations](https://www.oconnoradv.com/open-source-software-demonstrations/)
+
 Download ready-made packs or create original 1280×720 artwork for the [Emby TuneIn plugin](https://github.com/oconnoradv/EmbyTuneIn).
 Choose a pack type:
 
